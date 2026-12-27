@@ -5,10 +5,13 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-BASE = Path(r"E:/AI/纪念日礼物/app/web/assets")
+BASE = Path(__file__).resolve().parent / "web" / "assets"
 BASE.mkdir(parents=True, exist_ok=True)
 
-china = json.loads(Path(r"E:/AI/纪念日礼物/preview/china.json").read_text(encoding="utf-8"))
+_src = Path(__file__).resolve().parent.parent / "preview" / "china.json"
+if not _src.exists():
+    _src = BASE / "china.json"
+china = json.loads(_src.read_text(encoding="utf-8"))
 (BASE / "china.json").write_text(json.dumps(china, ensure_ascii=False), encoding="utf-8")
 
 MUNICIPAL = {"北京市", "天津市", "上海市", "重庆市", "香港特别行政区", "澳门特别行政区", "台湾省"}

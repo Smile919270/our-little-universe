@@ -17,7 +17,7 @@ DATA = APP / "testuidata10"
 PORT = 8778
 BASE = f"http://127.0.0.1:{PORT}"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-SHOTS = Path(r"E:/AI/纪念日礼物/preview/shots")
+SHOTS = Path(__file__).resolve().parent.parent / "preview" / "shots"
 
 sys.path.insert(0, str(APP))
 from fake_webdav import FakeWebDAV

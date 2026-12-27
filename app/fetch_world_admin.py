@@ -22,8 +22,8 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-BASE = Path(r"E:/AI/纪念日礼物/app/web/assets")
-CACHE = Path(r"E:/AI/纪念日礼物/app/.geo_cache")
+BASE = Path(__file__).resolve().parent / "web" / "assets"
+CACHE = Path(__file__).resolve().parent / ".geo_cache"
 GADM_CACHE = CACHE / "gadm"
 GADM_CACHE.mkdir(parents=True, exist_ok=True)
 OUT2 = BASE / "world_admin2"

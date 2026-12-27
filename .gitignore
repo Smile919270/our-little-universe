@@ -6,10 +6,9 @@ __pycache__/
 .venv/
 venv/
 
-# PyInstaller 构建产物与安装包
+# PyInstaller 构建产物
 dist/
 build/
-release/
 
 # 本地运行/开发数据与缓存
 app/.geo_cache/

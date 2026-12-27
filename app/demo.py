@@ -289,7 +289,7 @@ def make_icon(path_ico: Path, path_png: Path | None = None):
 
 
 if __name__ == "__main__":
-    base = Path(r"E:/AI/纪念日礼物/app/web/assets")
-    ensure_demo_photos(Path(r"E:/AI/纪念日礼物/app/devdata/photos"), Path(r"E:/AI/纪念日礼物/app/devdata/thumbs"))
+    base = Path(__file__).resolve().parent / "web" / "assets"
+    ensure_demo_photos(Path(__file__).resolve().parent / "devdata" / "photos", Path(__file__).resolve().parent / "devdata" / "thumbs")
     make_icon(base / "app.ico", base / "icon.png")
     print("demo photos + icon generated")

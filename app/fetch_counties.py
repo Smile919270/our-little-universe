@@ -19,9 +19,9 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-BASE = Path(r"E:/AI/纪念日礼物/app/web/assets")
+BASE = Path(__file__).resolve().parent / "web" / "assets"
 OUT_DIR = BASE / "counties"
-CACHE = Path(r"E:/AI/纪念日礼物/app/.geo_cache/county")
+CACHE = Path(__file__).resolve().parent / ".geo_cache" / "county"
 CACHE.mkdir(parents=True, exist_ok=True)
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

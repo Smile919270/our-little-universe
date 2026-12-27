@@ -19,7 +19,7 @@ DATA = APP / "testuidata13"
 PORT = 8782
 BASE = f"http://127.0.0.1:{PORT}"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-SHOTS = Path(r"E:/AI/纪念日礼物/preview/shots")
+SHOTS = Path(__file__).resolve().parent.parent / "preview" / "shots"
 SAMPLE = APP / "devdata" / "photos" / "demo_hangzhou_sunset.jpg"
 
 

@@ -21,8 +21,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-BASE = Path(r"E:/AI/纪念日礼物/app/web/assets")
-CACHE = Path(r"E:/AI/纪念日礼物/app/.geo_cache")
+BASE = Path(__file__).resolve().parent / "web" / "assets"
+CACHE = Path(__file__).resolve().parent / ".geo_cache"
 CACHE.mkdir(parents=True, exist_ok=True)
 
 # province name -> city-level adcode used in cities.json (municipalities & SARs are single "cities")

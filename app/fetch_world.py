@@ -13,8 +13,8 @@ import math
 import urllib.request
 from pathlib import Path
 
-BASE = Path(r"E:/AI/纪念日礼物/app/web/assets")
-CACHE = Path(r"E:/AI/纪念日礼物/app/.geo_cache")
+BASE = Path(__file__).resolve().parent / "web" / "assets"
+CACHE = Path(__file__).resolve().parent / ".geo_cache"
 CACHE.mkdir(parents=True, exist_ok=True)
 
 SOURCES = [

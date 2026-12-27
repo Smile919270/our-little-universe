@@ -17,6 +17,13 @@
 
 所有数据默认保存在本机 `%APPDATA%\OurLittleUniverse`，不联网、不上传。
 
+## 下载安装
+
+- **安装包**：到 [Releases](https://github.com/Smile919270/our-little-universe/releases/latest) 下载 `恋爱日志_安装包_v1.9.0.exe`（约 41 MB，也可在仓库 `release/` 目录直接下载），双击按向导安装即可
+- **系统要求**：64 位 Windows 10 及以上
+- **初始密码**：`0427`（4 位数字锁屏），进入后可在「设置 → 密码锁」修改或关闭
+- **卸载**：Windows「设置 → 应用」或开始菜单「卸载恋爱日志」，卸载时可选择是否同时删除个人数据（默认保留）
+
 ## 运行
 
 发布版：直接运行 `恋爱日志.exe`（无需安装 Python，Windows 10 及以上 64 位）。
@@ -65,3 +72,7 @@ ISCC.exe installer\setup.iss     # 生成 release/恋爱日志_安装包_v1.9.0.
 运行时：Pillow、pillow-heif、pycryptodome、pystray、winotify、qrcode、pywebview（WebView2 回退）。详见 `app/requirements.txt`。
 
 构建：PyInstaller；安装包：Inno Setup 6；界面自动化测试（可选）：Playwright。
+
+## 许可证
+
+[MIT License](LICENSE)

@@ -17,7 +17,7 @@ DATA = APP / "testuidata14"
 PORT = 8783
 BASE = f"http://127.0.0.1:{PORT}"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-SHOTS = Path(r"E:/AI/纪念日礼物/preview/shots")
+SHOTS = Path(__file__).resolve().parent.parent / "preview" / "shots"
 
 
 def check(cond, msg):
