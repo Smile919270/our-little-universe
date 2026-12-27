@@ -11,7 +11,7 @@
 #define MyAppExeName "恋爱日志.exe"
 #define MyAppGUID "E0A6CF01-9DA4-44DE-BA0A-F7B48298DEAD"
 #define MyDataDirName "OurLittleUniverse"
-#define MyOutputBase "恋爱日志_安装包_v1.9.0"
+#define MyOutputBase "OurLittleUniverse-Setup-v1.9.0"
 
 [Setup]
 ; AppId 固定不变，后续版本升级安装时会自动覆盖旧版本

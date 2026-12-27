@@ -19,7 +19,7 @@
 
 ## 下载安装
 
-- **安装包**：到 [Releases](https://github.com/Smile919270/our-little-universe/releases/latest) 下载 `恋爱日志_安装包_v1.9.0.exe`（约 41 MB，也可在仓库 `release/` 目录直接下载），双击按向导安装即可
+- **安装包**：到 [Releases](https://github.com/Smile919270/our-little-universe/releases/latest) 下载 `OurLittleUniverse-Setup-v1.9.0.exe`（约 41 MB，也可在仓库 `release/` 目录直接下载），双击按向导安装即可
 - **系统要求**：64 位 Windows 10 及以上
 - **初始密码**：`0427`（4 位数字锁屏），进入后可在「设置 → 密码锁」修改或关闭
 - **卸载**：Windows「设置 → 应用」或开始菜单「卸载恋爱日志」，卸载时可选择是否同时删除个人数据（默认保留）
@@ -48,7 +48,7 @@ pyinstaller 恋爱日志.spec        # 生成 dist/恋爱日志.exe
 安装包（需安装 Inno Setup 6）：
 
 ```bash
-ISCC.exe installer\setup.iss     # 生成 release/恋爱日志_安装包_v1.9.0.exe
+ISCC.exe installer\setup.iss     # 生成 release/OurLittleUniverse-Setup-v1.9.0.exe
 ```
 
 ## 目录结构
