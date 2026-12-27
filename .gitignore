@@ -1,0 +1,29 @@
+# Python 字节码
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+
+# PyInstaller 构建产物与安装包
+dist/
+build/
+release/
+
+# 本地运行/开发数据与缓存
+app/.geo_cache/
+app/devdata/
+data/
+*.db
+*.db-journal
+*.log
+
+# 设计稿与截图素材（体积较大）
+preview/
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

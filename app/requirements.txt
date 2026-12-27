@@ -1,0 +1,26 @@
+# 运行时依赖
+pillow==13.0.0
+pillow_heif==1.9.0
+pycryptodome==4.8.0
+pystray==0.19.5
+winotify==1.1.0
+qrcode==8.3.1
+pywebview==6.2.1
+pythonnet==3.2.1
+clr_loader==0.3.1
+pywin32-ctypes==0.2.3
+proxy_tools==0.1.0
+bottle==0.13.5
+colorama==0.4.6
+cffi==2.1.1
+pycparser==3.12
+six==1.17.0
+typing_extensions==4.16.0
+
+# 构建（打包 exe）
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+altgraph==0.17.5
+pefile==2024.8.26
+packaging==26.4
+setuptools==84.2.1
